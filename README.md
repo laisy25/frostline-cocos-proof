@@ -3,7 +3,7 @@
 > **这是技术验证原型（technical spike），不是最终参考成品。**  
 > 它用于验证 Cocos Creator 3.8.8 的 2D 构建、键盘输入、运行时绘制、HUD 与最小生存/建造闭环。最终题包中的 `starter`、`reference`、`tests`、`playtest` 会按完整规则重新制作；本仓库不声称已实现狼 AI、石矛、完整胜负条件、起始工程拆分或双层测试。
 
-- 在线试玩（GitHub Pages）：https://laisy25.github.io/frostline-cocos-proof/
+- 在线试玩（GitHub Pages）：https://laisy25.github.io/frostline-cocos-proof/ （已用同一 E2E 脚本实测，退出码 0，见 `e2e/pages-last-run.json`）
 - 仓库：https://github.com/laisy25/frostline-cocos-proof
 - 验证日期：2026-12-30（Asia/Shanghai）
 - 引擎：Cocos Creator 3.8.8 / web-desktop

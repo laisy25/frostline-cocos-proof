@@ -53,17 +53,19 @@ campfire. The observed run (also stored as `e2e/last-run.json`) was:
 - `consoleErrors=[]`
 - process exit code 0
 
-Relevant SHA-256 (current revision):
+Relevant immutable build/source hashes (screenshots and per-run state files are
+not hashed here because their bytes vary with timing and browser rasterization):
 
 ```
 484e29771f711ba170e722563bfb75379c23503f9ce9f92f70e5a8d34f9d8b92  assets/scripts/GameRoot.ts
 b38d5fafc74b0b1bc5371e5174863d1f2ff9f2e175fd552a62a15c30617cda0f  docs/index.html
 14cad8a0e1eb3c9e4f5204c28c7f7e8320f3c20919406114d63ec0d5ae519462  docs/assets/main/index.js
 dba8ecf54af06baea68fd710b0fd90d4053d2dfa7d8d4656051599e570a8aa35  docs/src/settings.json
-303eaa1a1b4891d383eb733c71ea76891dc3097f7ac5d26ae8ba4775915301e9  e2e/last-run.json
-c663a18f4837592f17b28c71038d641629e69cb6ae0f01afb06d0fca932aaf1b  screenshots/initial.png
-f1840abfb06f149383f5755f60c7c090669029e3c5d8a0d198372a6ac3993a66  screenshots/campfire.png
 ```
+
+The same `probe.js` was also run against the published GitHub Pages URL
+(`https://laisy25.github.io/frostline-cocos-proof/`) with exit code 0 and the
+same `fires=1` result; that run is stored as `e2e/pages-last-run.json`.
 
 The screenshots in `screenshots/` are captures of the current build at
 1280x960 (the initial state and the state immediately after building the
